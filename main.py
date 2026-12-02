@@ -3,7 +3,8 @@
 
 Entry for make.fun's "Pitch the 1 kg High-Protein Pizza" bounty: what
 goes in it, how a whole kilo of pizza still lands a high protein
-count, and why it is worth baking.
+count, and why it is worth baking — a pitch that should make the
+reader want to bake it tonight.
 """
 
 import os
